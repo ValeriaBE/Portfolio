@@ -1,19 +1,48 @@
 export default function About() {
-    return (
-      <section id="about" className="text-white ">
-        <h2 className="lg:text-2xl text-xl font-bold mb-6">About Me</h2>
-        <div className="max-w-3xl text-lg">
-        <p className="mb-4">
-            Hello! I'm <span className="font-semibold text-teal-400">Valeria</span>, a developer and aspiring <span className="font-semibold">data scientist</span> with a strong foundation in software engineering and front-end development. Over the past five years, I've built responsive, accessible web interfaces using <span className="font-semibold">HTML5, CSS3, JavaScript, React, and Vue</span>, collaborating closely with cross-functional teams to deliver user-centered digital experiences.
-        </p>
-        <p className="mb-4">
-            I'm currently pursuing my <span className="font-semibold">M.S. in Political Analytics at Columbia University</span>, where I'm expanding my expertise in <span className="font-semibold">data science, statistical modeling, and causal inference</span>. My goal is to leverage <span className="font-semibold">R, Python, and SQL</span> to uncover insights from data and inform product and policy decisions.
+  return (
+    <section id="about" className="scroll-mt-20">
+      <h2 className="section-label mb-6">About</h2>
+      <div className="space-y-4 text-base text-zinc-700 leading-relaxed">
+        <p>
+          I&apos;m <span className="font-semibold text-zinc-900">Valeria</span>, a
+          graduate student in the{' '}
+          <span className="font-semibold text-zinc-900">
+            M.S. in Political Analytics program at Columbia University
+          </span>{' '}
+          (Spring 2027) with over six years of professional software engineering
+          experience.
         </p>
         <p>
-            I'm passionate about using data to understand human behavior and create meaningful, evidence-based solutions especially in areas that promote <span className="font-semibold">education, empowerment, and innovation</span>.
+          My work sits at the intersection of{' '}
+          <span className="font-semibold text-zinc-900">
+            quantitative research, public opinion, and interactive data
+            visualization
+          </span>
+          . In my graduate training, I use{' '}
+          <span className="font-semibold text-zinc-900">R, Python, and SQL</span>{' '}
+          to analyze survey data, evaluate causal relationships, and build
+          reproducible workflows—pairing statistical rigor with the engineering
+          background needed to ship clean, accessible data tools and
+          scrollytelling reports.
         </p>
+      </div>
+
+      <div className="grid sm:grid-cols-2 gap-6 mt-8 pt-6 border-t border-zinc-200/80 text-sm">
+        <div>
+          <h3 className="section-label mb-2">Analytics &amp; Research</h3>
+          <p className="text-zinc-700">
+            R, Python, SQL, Statistical Modeling, Causal Inference, Survey
+            Design, Data Quality Auditing
+          </p>
         </div>
-      </section>
-    );
-  }
-  
+        <div>
+          <h3 className="section-label mb-2">Visualization &amp; Engineering</h3>
+          <p className="text-zinc-700">
+            D3.js, React, TypeScript, JavaScript, Vue, HTML5/CSS3, Git, WCAG
+            Accessibility
+          </p>
+        </div>
+      </div>
+    </section>
+  );
+}
